@@ -45,7 +45,13 @@ namespace Reading_a_File
         {
             DisplayToList();
 
-            this.Hide();
+           
+        }
+
+        private void RecordBtn_Click(object sender, EventArgs e)
+        {
+            FrmStudentRecord frmStudentRecord = new FrmStudentRecord();
+            frmStudentRecord.ShowDialog();
         }
     }
 }

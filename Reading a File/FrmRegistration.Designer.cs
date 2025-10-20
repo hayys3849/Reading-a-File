@@ -28,7 +28,6 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.RecordBtn = new System.Windows.Forms.Button();
             this.comboBoxGender = new System.Windows.Forms.ComboBox();
             this.label10 = new System.Windows.Forms.Label();
             this.panel9 = new System.Windows.Forms.Panel();
@@ -68,15 +67,6 @@
             this.panel1.SuspendLayout();
             this.panel5.SuspendLayout();
             this.SuspendLayout();
-            // 
-            // RecordBtn
-            // 
-            this.RecordBtn.Location = new System.Drawing.Point(847, 35);
-            this.RecordBtn.Name = "RecordBtn";
-            this.RecordBtn.Size = new System.Drawing.Size(75, 23);
-            this.RecordBtn.TabIndex = 17;
-            this.RecordBtn.Text = "Record";
-            this.RecordBtn.UseVisualStyleBackColor = true;
             // 
             // comboBoxGender
             // 
@@ -196,6 +186,7 @@
             this.button1.TabIndex = 16;
             this.button1.Text = "Register";
             this.button1.UseVisualStyleBackColor = true;
+            this.button1.Click += new System.EventHandler(this.button1_Click_1);
             // 
             // panel6
             // 
@@ -401,10 +392,10 @@
             // label1
             // 
             this.label1.AutoSize = true;
-            this.label1.Font = new System.Drawing.Font("Stencil", 20.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 20.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label1.Location = new System.Drawing.Point(26, 26);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(206, 32);
+            this.label1.Size = new System.Drawing.Size(160, 31);
             this.label1.TabIndex = 6;
             this.label1.Text = "Registration";
             // 
@@ -412,8 +403,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(949, 334);
-            this.Controls.Add(this.RecordBtn);
+            this.ClientSize = new System.Drawing.Size(949, 332);
             this.Controls.Add(this.panel9);
             this.Controls.Add(this.panel8);
             this.Controls.Add(this.panel7);
@@ -452,8 +442,6 @@
         }
 
         #endregion
-
-        private System.Windows.Forms.Button RecordBtn;
         private System.Windows.Forms.ComboBox comboBoxGender;
         private System.Windows.Forms.Label label10;
         private System.Windows.Forms.Panel panel9;

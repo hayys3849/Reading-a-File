@@ -31,20 +31,23 @@
             this.lvShowText = new System.Windows.Forms.ListView();
             this.btnOpen = new System.Windows.Forms.Button();
             this.openFileDialog1 = new System.Windows.Forms.OpenFileDialog();
+            this.RecordBtn = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // lvShowText
             // 
+            this.lvShowText.Alignment = System.Windows.Forms.ListViewAlignment.Left;
             this.lvShowText.HideSelection = false;
-            this.lvShowText.Location = new System.Drawing.Point(30, 30);
+            this.lvShowText.Location = new System.Drawing.Point(12, 12);
             this.lvShowText.Name = "lvShowText";
-            this.lvShowText.Size = new System.Drawing.Size(377, 162);
+            this.lvShowText.Size = new System.Drawing.Size(566, 268);
             this.lvShowText.TabIndex = 0;
             this.lvShowText.UseCompatibleStateImageBehavior = false;
+            this.lvShowText.View = System.Windows.Forms.View.List;
             // 
             // btnOpen
             // 
-            this.btnOpen.Location = new System.Drawing.Point(181, 217);
+            this.btnOpen.Location = new System.Drawing.Point(12, 286);
             this.btnOpen.Name = "btnOpen";
             this.btnOpen.Size = new System.Drawing.Size(75, 23);
             this.btnOpen.TabIndex = 1;
@@ -56,11 +59,22 @@
             // 
             this.openFileDialog1.FileName = "openFileDialog1";
             // 
+            // RecordBtn
+            // 
+            this.RecordBtn.Location = new System.Drawing.Point(503, 286);
+            this.RecordBtn.Name = "RecordBtn";
+            this.RecordBtn.Size = new System.Drawing.Size(75, 23);
+            this.RecordBtn.TabIndex = 18;
+            this.RecordBtn.Text = "Records";
+            this.RecordBtn.UseVisualStyleBackColor = true;
+            this.RecordBtn.Click += new System.EventHandler(this.RecordBtn_Click);
+            // 
             // FrmOpenTextFile
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(435, 265);
+            this.ClientSize = new System.Drawing.Size(590, 314);
+            this.Controls.Add(this.RecordBtn);
             this.Controls.Add(this.btnOpen);
             this.Controls.Add(this.lvShowText);
             this.Name = "FrmOpenTextFile";
@@ -74,6 +88,7 @@
         private System.Windows.Forms.ListView lvShowText;
         private System.Windows.Forms.Button btnOpen;
         private System.Windows.Forms.OpenFileDialog openFileDialog1;
+        private System.Windows.Forms.Button RecordBtn;
     }
 }
 
